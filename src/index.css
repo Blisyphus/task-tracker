@@ -111,3 +111,23 @@ body {
 
 .container .task-list .task-btns .done-btn {
 }
+
+.clear-all-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+#clear-all {
+  width: 100%;
+  display: flex;
+  padding: 12px;
+  background-color: tomato;
+  color: var(--text-color);
+  border: none;
+  outline: none;
+  border-radius: 7px;
+  text-align: center;
+  justify-content: center;
+  cursor: pointer;
+}
