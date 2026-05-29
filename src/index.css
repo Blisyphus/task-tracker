@@ -35,3 +35,29 @@ body {
   font-size: 30px;
   margin-bottom: 10px;
 }
+
+.container .task-form {
+  display: flex;
+  width: 100%;
+  gap: 5px;
+}
+
+.container .task-form input {
+  padding: 18px;
+  width: 90%;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  outline: none;
+}
+
+.container .task-form button {
+  padding: 15px;
+  width: 10%;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--blue-color);
+  color: var(--text-color);
+  cursor: pointer;
+}
