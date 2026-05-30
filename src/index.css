@@ -105,8 +105,8 @@ body {
   color: var(--text-color);
 }
 
-.container .task-list .task-btns .delete-btn {
-  /* color: tomato; */
+.container .task-list .task-btns .delete-btn:hover {
+  color: tomato;
 }
 
 .container .task-list .task-btns .done-btn {
@@ -130,4 +130,8 @@ body {
   text-align: center;
   justify-content: center;
   cursor: pointer;
+}
+
+#clear-all:hover{
+  background-color: rgb(201, 74, 52);
 }

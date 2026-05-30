@@ -56,7 +56,7 @@ const App = () => {
   return (
     <div className="container">
       <div className="task-header">
-        <h1>Todo App</h1>
+        <h1>Task Manager</h1>
         <span>Stay organized, achieve more</span>
       </div>
 
