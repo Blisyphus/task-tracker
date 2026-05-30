@@ -54,10 +54,10 @@ const App = () => {
   };
 
   return (
-    <div className="container">
+    <section className="container">
       <div className="task-header">
         <h1>Task Manager</h1>
-        <span>Stay organized, achieve more</span>
+        <p>Stay organized, achieve more</p>
       </div>
 
       <form className="task-form" onSubmit={addTask}>
@@ -97,7 +97,7 @@ const App = () => {
           <button id="clear-all">Clear All Tasks</button>
         </div>
       )}
-    </div>
+    </section>
   );
 };
 
