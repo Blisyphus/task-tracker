@@ -48,8 +48,8 @@ const App = () => {
   const toggleDone = (taskId) => {
     setTasks(
       tasks.map((task) =>
-        task.id === taskId ? { ...task, done: !task.done } : task
-      )
+        task.id === taskId ? { ...task, done: !task.done } : task,
+      ),
     );
   };
 
